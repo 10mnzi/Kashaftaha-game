@@ -1,0 +1,11 @@
+{
+  "appId": "com.kashaftaha.game",
+  "appName": "كشفتها؟",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "AdMob": {
+      "appId": "ca-app-pub-2001172099455487~7432789846"
+    }
+  }
+}
