@@ -1,0 +1,19 @@
+{
+  "name": "kashaftaha-game",
+  "version": "1.0.0",
+  "description": "كشفتها؟ - لعبة الألغاز والتركيز",
+  "main": "index.js",
+  "scripts": {
+    "build": "mkdir -p www && cp index.html www/index.html"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/ios": "^6.0.0",
+    "@capacitor-community/admob": "^6.0.0",
+    "cordova-plugin-purchase": "^13.11.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
